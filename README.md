@@ -30,8 +30,8 @@ sudo apt install translate-shell
 
 ```bash
 # استنساخ المستودع (يرجى استبدال الرابط الفعلي)
-git clone https://github.com/YourUsername/web-translator-tool.git
-cd web-translator-tool
+git clone https://github.com/YasinMohammedSaid/Download-and-translate-websites.git
+cd Download-and-translate-websites
 ```
 
 ### 2\. تثبيت مكتبات Python
@@ -47,7 +47,7 @@ pip install beautifulsoup4 click googletrans translate tqdm argostranslate
 قم بتشغيل السكربت في وضع سطر الأوامر لتظهر لك الواجهة التفاعلية:
 
 ```bash
-python web_translator_tool.py
+python web_translator_tool13.py
 ```
 
 -----
